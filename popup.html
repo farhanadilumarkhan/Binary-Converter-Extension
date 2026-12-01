@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Binary Converter - Quick Base Tool</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <main class="popup">
+    <header class="header">
+      <img class="brand-logo" src="icons/icon-48.png" alt="">
+      <div>
+        <h1>Binary Converter</h1>
+        <p>Quick base &amp; text conversions</p>
+      </div>
+    </header>
+
+    <section class="converter" aria-label="Quick converter">
+      <label class="field-label" for="mode">Conversion</label>
+      <select id="mode">
+        <option value="text-to-binary">Text → Binary</option>
+        <option value="binary-to-text">Binary → Text</option>
+        <option value="decimal-to-binary">Decimal → Binary</option>
+        <option value="binary-to-decimal">Binary → Decimal</option>
+        <option value="hex-to-decimal">Hex → Decimal</option>
+        <option value="decimal-to-hex">Decimal → Hex</option>
+      </select>
+
+      <label class="field-label" for="input">Input</label>
+      <textarea id="input" rows="4" spellcheck="false" autocomplete="off" placeholder="Type or paste a value..."></textarea>
+
+      <div class="output-heading">
+        <label class="field-label" for="output">Result</label>
+        <button id="copy" class="copy-button" type="button" disabled>Copy Result</button>
+      </div>
+      <textarea id="output" rows="4" readonly spellcheck="false" placeholder="Your converted result will appear here"></textarea>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </section>
+
+    <footer class="footer">
+      <a class="suite-link" href="https://binaryconverter.org" target="_blank" rel="noopener noreferrer">Open Full Suite (15+ Tools) <span aria-hidden="true">↗</span></a>
+      <nav class="tool-links" aria-label="More tools">
+        <a href="https://binaryconverter.org/binary-to-text" target="_blank" rel="noopener noreferrer">Binary to Text</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://binaryconverter.org/binary-to-decimal" target="_blank" rel="noopener noreferrer">Binary to Decimal</a>
+      </nav>
+    </footer>
+  </main>
+</body>
+</html>
